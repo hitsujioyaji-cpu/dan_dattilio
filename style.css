@@ -1,0 +1,46 @@
+@font-face{font-family:Alegreya;font-weight:700;font-display:swap;src:url(fonts/Alegreya-700.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(fonts/AlegreyaSans-400.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(fonts/AlegreyaSans-700.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#fff;--ink:#22272b;--soft:#586068;--slate:#2b3238;--line:#d5d8da;--lichen:#e3b02b;--leaf:#3d5a2e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,56px)}h2{font-size:clamp(27px,3vw,36px)}h3{font-size:23px}
+p{margin:.7em 0;max-width:66ch}a{color:var(--leaf);text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--lichen);outline-offset:3px}
+.small,figcaption{font-size:15px;color:var(--soft)}figure{margin:0}figcaption{margin-top:10px}
+.band,header,footer{padding-inline:max(5vw,18px,calc((100vw - 1240px)/2))}.band{padding-block:clamp(40px,6vw,84px)}
+.draft{margin:0;max-width:none;padding:5px 18px;background:var(--lichen);color:#22272b;text-align:center;font-size:15px;font-weight:700}
+header{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;justify-content:space-between;background:var(--slate)}
+header a{color:#fff;text-decoration:none;display:inline-block;padding:13px 0}header a:hover{text-decoration:underline}
+.brand{font:700 21px Alegreya,Georgia,serif}nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.btn{display:inline-block;background:var(--lichen);color:#22272b;font-weight:700;text-decoration:none;padding:11px 22px;border-radius:4px}
+.btn:hover{background:#f0c24a}.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.alt:hover{background:#ffffff22}
+.hero{background:var(--slate);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
+.hero img{grid-column:2;grid-row:1;width:100%;height:clamp(420px,64vh,680px);object-fit:cover}
+.say{grid-column:1;grid-row:1;align-self:center;padding:40px 4vw 40px max(5vw,18px,calc((100vw - 1240px)/2))}.say p{font-size:20px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin:30px 0 0}dl div{border-top:2px solid var(--ink);padding-top:8px}
+dt{font:700 36px/1.1 Alegreya,Georgia,serif}dd{margin:0;color:var(--soft);font-size:16px}
+.slate{background:var(--slate);color:#fff;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-block:clamp(30px,4vw,52px)}.slate p{margin-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px;margin-top:28px}
+.card{color:inherit;text-decoration:none}.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:14px}
+.card p{margin:.35em 0 0;color:var(--soft)}.card:hover h3{text-decoration:underline}
+footer{background:var(--slate);color:#d5d8da;padding-block:26px;font-size:15px}footer p{max-width:none;margin:0}
+.guide{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(28px,5vw,72px)}aside{font-size:16px}
+aside details{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto}summary{font-weight:700;cursor:pointer;padding:6px 0}aside ol{padding-left:1.4em;margin:0}aside li{padding:4px 0}
+article{max-width:800px}article h2{margin:1.7em 0 .5em}article figure{margin:26px 0}li{margin:.35em 0}
+pre{background:var(--slate);color:#fff;padding:16px;border-radius:4px;overflow-x:auto;font-size:14px}code{font-family:Consolas,monospace;font-size:.87em;overflow-wrap:anywhere}pre code{font-size:14px;overflow-wrap:normal}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4;margin:20px 0}th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}th{border-bottom:2px solid var(--ink)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 34px}.flow div{border:2px solid var(--ink);border-radius:4px;padding:12px;font-size:15px;line-height:1.35;position:relative}
+.flow b{display:block;font-size:17px}.flow .plan{border:2px dashed var(--soft)}.flow .n6{grid-column:3;grid-row:1/3;align-content:center;background:var(--lichen)}
+.flow .n0::after,.flow .n1::after,.flow .n2::after,.flow .n3::after,.flow .n4::after,.flow .n5::after{content:"→";position:absolute;right:-28px;top:50%;translate:0 -50%;font-size:20px}
+.pro section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:8px 40px;border-top:2px solid var(--ink);padding:20px 0 34px}.pro h2{font-size:26px}.pro p:first-child{margin-top:0}
+.pro h1{margin-bottom:.4em}.lead{font-size:22px}.blank{color:var(--soft)}.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px}.row>span{color:var(--soft)}.row{margin-bottom:12px}.row p{margin:0}.note{color:var(--soft)}
+.todo{border:2px dashed var(--soft);border-radius:4px;padding:14px 18px;color:var(--soft)}.todo b{color:var(--ink);margin-right:12px}
+@media(max-width:860px){.hero,.why,.guide{grid-template-columns:minmax(0,1fr)}.hero img{grid-column:1;height:auto;aspect-ratio:16/10}.say{grid-row:2;padding-inline:max(5vw,18px)}aside details{position:static;max-height:none}}
+@media(max-width:600px){.cards,.flow{grid-template-columns:minmax(0,1fr)}.flow .n6{grid-column:1;grid-row:auto}.flow div::after{display:none}.flow .n0{order:1}.flow .n1{order:2}.flow .n2{order:3}.flow .n3{order:4}.flow .n4{order:5}.flow .n5{order:6}.flow .n6{order:7}.flow .n7{order:8}
+.pro section{grid-template-columns:minmax(0,1fr)}thead{display:none}tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:3px 0}td::before{content:attr(data-l) ": ";font-weight:700}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

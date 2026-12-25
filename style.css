@@ -55,3 +55,5 @@ a:hover .flag i,a:focus-visible .flag i{animation-name:wave2;animation-iteration
 @keyframes wave2{50%{transform:translateY(calc(var(--i)*.4px))}}
 @media (prefers-reduced-motion:reduce){.flag i,a:hover .flag i,a:focus-visible .flag i{animation:none}}
 :lang(ja){font-variant-numeric:lining-nums}
+@media(min-width:1379px){.hero{padding:28px calc((100vw - 1240px)/2) 56px}.say{padding:0 48px 0 0}.hero img{height:clamp(420px,56vh,560px);border-radius:4px}}
+@media(max-width:860px){header{column-gap:14px}nav{column-gap:15px}.flag{margin-right:5px}}
